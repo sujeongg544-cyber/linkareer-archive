@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T18:50:39.035596+09:00",
-  "generated_date": "2026-12-14",
-  "cutoff_date": "2026-11-15",
+  "generated_at": "2026-12-16T00:55:13.413615+09:00",
+  "generated_date": "2026-12-16",
+  "cutoff_date": "2026-11-17",
   "days": 30,
-  "total": 55,
+  "total": 54,
   "tab_labels": {
     "activity": "맞춤 활동",
     "recruit": "맞춤 채용",
@@ -19,7 +19,7 @@
   "counts": {
     "activity": 14,
     "recruit": 10,
-    "news": 25,
+    "news": 24,
     "tip": 6
   },
   "tabs": {
@@ -31,9 +31,9 @@
         "title": "✈️도쿄부터 라오스까지! 해외 보내주는 글로벌 대외활동 공고.zip",
         "url": "https://community.linkareer.com/job-materials/6850378",
         "date": "2026-12-14",
-        "date_raw": "16:30",
-        "views": 243,
-        "likes": 1
+        "date_raw": "2026.12.14",
+        "views": 408,
+        "likes": 2
       },
       {
         "id": 6824184,
@@ -43,7 +43,7 @@
         "url": "https://community.linkareer.com/job-materials/6824184",
         "date": "2026-12-07",
         "date_raw": "2026.12.07",
-        "views": 368,
+        "views": 385,
         "likes": 1
       },
       {
@@ -54,7 +54,7 @@
         "url": "https://community.linkareer.com/job-materials/6808169",
         "date": "2026-12-03",
         "date_raw": "2026.12.03",
-        "views": 573,
+        "views": 581,
         "likes": 3
       },
       {
@@ -65,7 +65,7 @@
         "url": "https://community.linkareer.com/job-materials/6804043",
         "date": "2026-12-02",
         "date_raw": "2026.12.02",
-        "views": 533,
+        "views": 554,
         "likes": 2
       },
       {
@@ -76,7 +76,7 @@
         "url": "https://community.linkareer.com/job-materials/6801311",
         "date": "2026-12-01",
         "date_raw": "2026.12.01",
-        "views": 385,
+        "views": 406,
         "likes": 1
       },
       {
@@ -87,7 +87,7 @@
         "url": "https://community.linkareer.com/job-materials/6797124",
         "date": "2026-11-30",
         "date_raw": "2026.11.30",
-        "views": 680,
+        "views": 687,
         "likes": 1
       },
       {
@@ -98,7 +98,7 @@
         "url": "https://community.linkareer.com/job-materials/6782873",
         "date": "2026-11-26",
         "date_raw": "2026.11.26",
-        "views": 449,
+        "views": 451,
         "likes": 1
       },
       {
@@ -109,7 +109,7 @@
         "url": "https://community.linkareer.com/job-materials/6779253",
         "date": "2026-11-25",
         "date_raw": "2026.11.25",
-        "views": 755,
+        "views": 772,
         "likes": 1
       },
       {
@@ -120,7 +120,7 @@
         "url": "https://community.linkareer.com/job-materials/6775998",
         "date": "2026-11-24",
         "date_raw": "2026.11.24",
-        "views": 519,
+        "views": 522,
         "likes": 2
       },
       {
@@ -131,7 +131,7 @@
         "url": "https://community.linkareer.com/job-materials/6771046",
         "date": "2026-11-23",
         "date_raw": "2026.11.23",
-        "views": 348,
+        "views": 351,
         "likes": 2
       },
       {
@@ -153,7 +153,7 @@
         "url": "https://community.linkareer.com/job-materials/6755151",
         "date": "2026-11-18",
         "date_raw": "2026.11.18",
-        "views": 398,
+        "views": 399,
         "likes": 2
       },
       {
@@ -164,7 +164,7 @@
         "url": "https://community.linkareer.com/job-materials/6752995",
         "date": "2026-11-17",
         "date_raw": "2026.11.17",
-        "views": 13253,
+        "views": 13532,
         "likes": 20
       },
       {
@@ -175,7 +175,7 @@
         "url": "https://community.linkareer.com/job-materials/6751979",
         "date": "2026-11-17",
         "date_raw": "2026.11.17",
-        "views": 526,
+        "views": 530,
         "likes": 1
       }
     ],
@@ -187,8 +187,8 @@
         "title": "💼문과생에게 추천하는! 인사·재무 경영지원 신입·인턴 공고 LIST",
         "url": "https://community.linkareer.com/job-materials/6850368",
         "date": "2026-12-14",
-        "date_raw": "16:30",
-        "views": 207,
+        "date_raw": "2026.12.14",
+        "views": 361,
         "likes": 1
       },
       {
@@ -199,7 +199,7 @@
         "url": "https://community.linkareer.com/job-materials/6831584",
         "date": "2026-12-09",
         "date_raw": "2026.12.09",
-        "views": 368,
+        "views": 380,
         "likes": 1
       },
       {
@@ -210,7 +210,7 @@
         "url": "https://community.linkareer.com/job-materials/6824193",
         "date": "2026-12-07",
         "date_raw": "2026.12.07",
-        "views": 343,
+        "views": 363,
         "likes": 1
       },
       {
@@ -221,7 +221,7 @@
         "url": "https://community.linkareer.com/job-materials/6808132",
         "date": "2026-12-03",
         "date_raw": "2026.12.03",
-        "views": 475,
+        "views": 479,
         "likes": 1
       },
       {
@@ -232,7 +232,7 @@
         "url": "https://community.linkareer.com/job-materials/6796799",
         "date": "2026-12-02",
         "date_raw": "2026.12.02",
-        "views": 578,
+        "views": 582,
         "likes": 1
       },
       {
@@ -243,7 +243,7 @@
         "url": "https://community.linkareer.com/job-materials/6796553",
         "date": "2026-12-01",
         "date_raw": "2026.12.01",
-        "views": 392,
+        "views": 403,
         "likes": 1
       },
       {
@@ -254,7 +254,7 @@
         "url": "https://community.linkareer.com/job-materials/6796521",
         "date": "2026-11-30",
         "date_raw": "2026.11.30",
-        "views": 410,
+        "views": 411,
         "likes": 0
       },
       {
@@ -265,7 +265,7 @@
         "url": "https://community.linkareer.com/job-materials/6775935",
         "date": "2026-11-25",
         "date_raw": "2026.11.25",
-        "views": 311,
+        "views": 312,
         "likes": 1
       },
       {
@@ -287,20 +287,20 @@
         "url": "https://community.linkareer.com/job-materials/6755117",
         "date": "2026-11-18",
         "date_raw": "2026.11.18",
-        "views": 304,
+        "views": 305,
         "likes": 1
       }
     ],
     "news": [
       {
-        "id": 6849572,
+        "id": 6854111,
         "category": "뉴스",
         "tab": "news",
-        "title": "[12/14] 대보건설, 49대 1 경쟁률 뚫은 공채 18기 신입사원 19명 현장 배치",
-        "url": "https://community.linkareer.com/job-materials/6849572",
-        "date": "2026-12-14",
-        "date_raw": "13:30",
-        "views": 150,
+        "title": "[12/15] SK하이닉스, 교육·채용 연계로 협력사 인재 확보 지원",
+        "url": "https://community.linkareer.com/job-materials/6854111",
+        "date": "2026-12-15",
+        "date_raw": "2026.12.15",
+        "views": 812,
         "likes": 0
       },
       {
@@ -311,7 +311,7 @@
         "url": "https://community.linkareer.com/job-materials/6840075",
         "date": "2026-12-11",
         "date_raw": "2026.12.11",
-        "views": 693,
+        "views": 711,
         "likes": 0
       },
       {
@@ -322,7 +322,18 @@
         "url": "https://community.linkareer.com/job-materials/6832426",
         "date": "2026-12-09",
         "date_raw": "2026.12.09",
-        "views": 381,
+        "views": 389,
+        "likes": 0
+      },
+      {
+        "id": 6828486,
+        "category": "뉴스",
+        "tab": "news",
+        "title": "[12/8] “응시자 전원 금속탐지”…공공기관 채용시험 ‘AI 커닝’ 차단 비상",
+        "url": "https://community.linkareer.com/job-materials/6828486",
+        "date": "2026-12-08",
+        "date_raw": "2026.12.08",
+        "views": 301,
         "likes": 0
       },
       {
@@ -333,7 +344,7 @@
         "url": "https://community.linkareer.com/job-materials/6827703",
         "date": "2026-12-08",
         "date_raw": "2026.12.08",
-        "views": 343,
+        "views": 348,
         "likes": 0
       },
       {
@@ -344,7 +355,7 @@
         "url": "https://community.linkareer.com/job-materials/6824260",
         "date": "2026-12-07",
         "date_raw": "2026.12.07",
-        "views": 792,
+        "views": 800,
         "likes": 0
       },
       {
@@ -355,7 +366,7 @@
         "url": "https://community.linkareer.com/job-materials/6823745",
         "date": "2026-12-07",
         "date_raw": "2026.12.07",
-        "views": 454,
+        "views": 463,
         "likes": 0
       },
       {
@@ -366,7 +377,7 @@
         "url": "https://community.linkareer.com/job-materials/6813532",
         "date": "2026-12-04",
         "date_raw": "2026.12.04",
-        "views": 871,
+        "views": 872,
         "likes": 0
       },
       {
@@ -377,7 +388,7 @@
         "url": "https://community.linkareer.com/job-materials/6812349",
         "date": "2026-12-04",
         "date_raw": "2026.12.04",
-        "views": 417,
+        "views": 427,
         "likes": 0
       },
       {
@@ -388,7 +399,7 @@
         "url": "https://community.linkareer.com/job-materials/6809348",
         "date": "2026-12-03",
         "date_raw": "2026.12.03",
-        "views": 381,
+        "views": 383,
         "likes": 0
       },
       {
@@ -399,7 +410,7 @@
         "url": "https://community.linkareer.com/job-materials/6808270",
         "date": "2026-12-03",
         "date_raw": "2026.12.03",
-        "views": 361,
+        "views": 363,
         "likes": 0
       },
       {
@@ -410,7 +421,7 @@
         "url": "https://community.linkareer.com/job-materials/6805134",
         "date": "2026-12-02",
         "date_raw": "2026.12.02",
-        "views": 455,
+        "views": 457,
         "likes": 0
       },
       {
@@ -421,7 +432,7 @@
         "url": "https://community.linkareer.com/job-materials/6801317",
         "date": "2026-12-01",
         "date_raw": "2026.12.01",
-        "views": 569,
+        "views": 572,
         "likes": 0
       },
       {
@@ -432,7 +443,7 @@
         "url": "https://community.linkareer.com/job-materials/6800330",
         "date": "2026-12-01",
         "date_raw": "2026.12.01",
-        "views": 433,
+        "views": 435,
         "likes": 0
       },
       {
@@ -443,7 +454,7 @@
         "url": "https://community.linkareer.com/job-materials/6796093",
         "date": "2026-11-30",
         "date_raw": "2026.11.30",
-        "views": 1128,
+        "views": 1130,
         "likes": 0
       },
       {
@@ -465,7 +476,7 @@
         "url": "https://community.linkareer.com/job-materials/6779014",
         "date": "2026-11-25",
         "date_raw": "2026.11.25",
-        "views": 355,
+        "views": 358,
         "likes": 0
       },
       {
@@ -476,7 +487,7 @@
         "url": "https://community.linkareer.com/job-materials/6772655",
         "date": "2026-11-23",
         "date_raw": "2026.11.23",
-        "views": 725,
+        "views": 728,
         "likes": 0
       },
       {
@@ -498,7 +509,7 @@
         "url": "https://community.linkareer.com/job-materials/6762171",
         "date": "2026-11-20",
         "date_raw": "2026.11.20",
-        "views": 312,
+        "views": 314,
         "likes": 0
       },
       {
@@ -509,7 +520,7 @@
         "url": "https://community.linkareer.com/job-materials/6759562",
         "date": "2026-11-19",
         "date_raw": "2026.11.19",
-        "views": 636,
+        "views": 638,
         "likes": 0
       },
       {
@@ -520,7 +531,7 @@
         "url": "https://community.linkareer.com/job-materials/6756072",
         "date": "2026-11-18",
         "date_raw": "2026.11.18",
-        "views": 1182,
+        "views": 1184,
         "likes": 1
       },
       {
@@ -542,29 +553,7 @@
         "url": "https://community.linkareer.com/job-materials/6752682",
         "date": "2026-11-17",
         "date_raw": "2026.11.17",
-        "views": 1176,
-        "likes": 0
-      },
-      {
-        "id": 6749107,
-        "category": "뉴스",
-        "tab": "news",
-        "title": "[11/16] \"시험만? 채용도\"…삼성·SK 등 'AI 커닝' 대책 마련 고심",
-        "url": "https://community.linkareer.com/job-materials/6749107",
-        "date": "2026-11-16",
-        "date_raw": "2026.11.16",
-        "views": 922,
-        "likes": 0
-      },
-      {
-        "id": 6748480,
-        "category": "뉴스",
-        "tab": "news",
-        "title": "[11/16] 청년 취업 한파 4년째인데...취업해도 46%는 비정규직",
-        "url": "https://community.linkareer.com/job-materials/6748480",
-        "date": "2026-11-16",
-        "date_raw": "2026.11.16",
-        "views": 375,
+        "views": 1179,
         "likes": 0
       }
     ],
@@ -577,7 +566,7 @@
         "url": "https://community.linkareer.com/job-materials/6813896",
         "date": "2026-12-04",
         "date_raw": "2026.12.04",
-        "views": 650,
+        "views": 653,
         "likes": 2
       },
       {
@@ -588,7 +577,7 @@
         "url": "https://community.linkareer.com/job-materials/6812782",
         "date": "2026-12-04",
         "date_raw": "2026.12.04",
-        "views": 470,
+        "views": 480,
         "likes": 2
       },
       {
@@ -599,7 +588,7 @@
         "url": "https://community.linkareer.com/job-materials/6812235",
         "date": "2026-12-04",
         "date_raw": "2026.12.04",
-        "views": 363,
+        "views": 377,
         "likes": 1
       },
       {
@@ -610,7 +599,7 @@
         "url": "https://community.linkareer.com/job-materials/6808499",
         "date": "2026-12-03",
         "date_raw": "2026.12.03",
-        "views": 520,
+        "views": 538,
         "likes": 2
       },
       {
@@ -621,7 +610,7 @@
         "url": "https://community.linkareer.com/job-materials/6805015",
         "date": "2026-12-02",
         "date_raw": "2026.12.02",
-        "views": 349,
+        "views": 352,
         "likes": 1
       },
       {
